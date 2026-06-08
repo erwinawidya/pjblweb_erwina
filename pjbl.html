@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORTOFOLIO DIRI</title>
+    <link rel="stylesheet" href="pjbl.css">
+</head>
+<body>
+    <header class="nav">
+        <center>
+        <h1>FORTOFOLIO DIRI</h1>
+
+<div class="container">
+    <nav>
+        <ul>
+            <li><a href="#Beranda">Beranda</a></li>
+            <li><a href="#project">project</a></li>
+            <li><a href="#form">form</a></li>
+        </ul>
+    </nav>
+</div>
+    </header>
+    <center><img src="gambar.jpg.jpeg"width="529" height="932"></center>
+    <center>
+    <section class="Beranda" id="Beranda"></section>
+    <h2>SELAMAT DATANG</h2>
+    <p>Di PORTOFOLIO 
+    <p>ERWINA WIDYA NARISWARI</p>
+    <p>
+        Saya adalah seorang pelajar SMK N 1 PURBALINGGA jurusan PPLG yang memiliki minat dalam 
+        menggambar, mendesain, dan ngoding.
+    </p>
+    <p>
+        Website ini dibuat untuk menampilkan portofolio dan 
+        data diri saya.
+    </p>
+    <h3>DATA SINGKAT</h3>
+    <ul>
+        <p>Nama : Erwina Widya Nariswari</p>
+        <p>Hobi : Menggambar, Mendesain, Ngoding</p>
+        <p>Cita-cita saya ingin menjadi guru</p>
+    </ul>
+</section>
+<section class="project" id="project">
+
+    <center>
+        <h2>Project Saya</h2>
+    </center>
+
+    <div class="project-container">
+
+        <div class="card">
+            <h3>Desain</h3>
+            <p>Saya membuat desain poster menggunakan Canva.dan mentracing mengunakan coral draw</p>
+        </div>
+
+        <div class="card">
+            <h3>Website HTML</h3>
+            <p>Membuat website portofolio menggunakan HTML, CSS, dan JavaScript.</p>
+        </div>
+
+        <div class="card">
+            <h3>kalkulator</h3>
+            <p>Membuat kalkulator mengunakan python dan customtkinter .</p>
+        </div>
+
+    </div>
+
+</section>
+    </center>
+    <center>
+
+<section class="form" id="form"></section>
+    <h2>SELAMAT DATANG DI</h2>
+    <p>Form Data Diri<form action=""></form></p>
+</head>
+<body>
+    <form onsubmit="kirimData(event)">
+        <fieldset>
+        <form onsubmit="kirimData(event)"></form>
+            <legend>Form</legend>
+            <div>
+                <label for="nama-lengkap">Nama lengkap:</label><br>
+                <input type="text" id="nama-lengkap" nama="nama_lengkap" required>
+            </div>
+
+            <div>
+                <label for="alamat">Alamat Saat Ini:</label><br>
+                <textarea id="alamat" name="alamat" rows="4" cols="33" required></textarea>
+            </div>
+
+            <div>
+                <label for="tempat-lahir">Tempat Lahir:</label><br>
+                <input type="text" id="tempat-lahir" name="tempat_lahir" required>
+            </div>
+
+            <div>
+                <label for="tgl-lahir">Tanggal Lahir:</label><br>
+                <input type="date" id="tgl-lahir" name="tgl_lahir" required>
+            </div>
+
+            <div>
+               <label for="telepon">No Telepon:</label><br>
+                <input 
+                type="tel"
+                id="telepon"
+                name="telepon"
+                oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+                required
+            >
+            </div>
+
+            <div>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div>
+                <label for="password">Password</label><br>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <p>Jenis Kelamin:</p>
+            <div>
+                <input type="radio" id="lk" name="jenis_kelamin" value="laki-laki">
+                <label for="lk">Laki-laki</label>
+            </div>
+            <div>
+                <input type="radio" id="pr" name="jenis_kelamin" value="perempuan">
+                <label for="pr">Perempuan</label>
+            </div>
+            <div>
+                <label for="agama">Agama:</label><br>
+                <select id="agama" name="agama" required>
+                    <option value="">Pilih Agama</option>
+                    <option value="islam">Islam</option>
+                    <option value="kristen">Kristen</option>
+                    <option value="katolik">Katolik</option>
+                    <option value="hindu">Hindu</option>
+                    <option value="budha">Budha</option>
+                    <option value="konghucu">Konghucu</option>
+                </select>
+            </div>
+            <center>
+            <div>
+                <label>Hobi:</label><br><br>
+                <input type="checkbox" id="menggambar" name="hobi[]" value="menggambar">
+                <label for="menggambar">Menggambar</label><br>
+        
+                <input type="checkbox" id="traveling" name="hobi[]" value="traveling">
+                <label for="traveling">Traveling</label><br>
+
+                <input type="checkbox" id="bermaingame" name="hobi[]" value="bermaingame">
+                <label for="bermaingame">Bermain Game</label><br>
+
+                <input type="checkbox" id="ngoding" name="hobi[]" value="ngoding">
+                <label for="ngoding">Ngoding</label><br>
+            </div>
+            </center>
+
+            <br>
+            <input type="submit" value="Submit">
+</form>
+<hr>
+
+<div id="hasilData">
+    <h3>Hasil Input Data</h3>
+</div>
+</fieldset>
+<script>
+function kirimData(event) {
+    event.preventDefault();
+
+    const nama = document.getElementById("nama-lengkap").value;
+    const alamat = document.getElementById("alamat").value;
+    const tempatLahir = document.getElementById("tempat-lahir").value;
+    const tglLahir = document.getElementById("tgl-lahir").value;
+    const telepon = document.getElementById("telepon").value;
+    const email = document.getElementById("email").value;
+    const agama = document.getElementById("agama").value;
+    let hobi = [];
+
+document.querySelectorAll('input[name="hobi[]"]:checked')
+.forEach((item) => {
+    hobi.push(item.value);
+});
+
+hobi = hobi.join(", ");
+
+    let jenisKelamin = "";
+    const jk = document.getElementsByName("jenis_kelamin");
+
+    for (let i = 0; i < jk.length; i++) {
+        if (jk[i].checked) {
+            jenisKelamin = jk[i].value;
+        }
+    }
+
+    document.getElementById("hasilData").innerHTML += `
+    <hr>
+        <p><b>Nama Lengkap:</b> ${nama}</p>
+        <p><b>Alamat:</b> ${alamat}</p>
+        <p><b>Tempat Lahir:</b> ${tempatLahir}</p>
+        <p><b>Tanggal Lahir:</b> ${tglLahir}</p>
+        <p><b>No Telepon:</b> ${telepon}</p>
+        <p><b>Email:</b> ${email}</p>
+        <p><b>Jenis Kelamin:</b> ${jenisKelamin}</p>
+        <p><b>Agama:</b> ${agama}</p>
+        <p><b>Hobi:</b> ${hobi}</p>
+    `;
+
+    alert("Data berhasil dikirim!");
+
+    document.querySelector("form").reset();
+}
+</script>
+</form>
+
+<footer>
+    <h3>Media Sosial</h3>
+
+    <p>Instagram: @ewna_nrw</p>
+    <p>TikTok: @aiue10_10</p>
+
+    <p>&copy; 2026 Website Saya</p>
+</footer>
+
+</body>
+</html>
